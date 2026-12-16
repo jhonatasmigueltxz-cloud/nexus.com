@@ -1,0 +1,53 @@
+{
+  "payments": {
+    "BFTEST99": {
+      "paymentId": "SIM-BFTEST99",
+      "amount": 89.9,
+      "status": "approved",
+      "simulate": true,
+      "createdAt": ""
+    },
+    "BFMXP9BU": {
+      "paymentId": "SIM-BFMXP9BU",
+      "amount": 1.0,
+      "status": "pending",
+      "simulate": true,
+      "createdAt": ""
+    },
+    "BFMXP9K1": {
+      "paymentId": "SIM-BFMXP9K1",
+      "amount": 1.0,
+      "status": "pending",
+      "simulate": true,
+      "createdAt": ""
+    },
+    "BFMXP9RM": {
+      "paymentId": "SIM-BFMXP9RM",
+      "amount": 1.0,
+      "status": "pending",
+      "simulate": true,
+      "createdAt": ""
+    },
+    "BFMXPA04": {
+      "paymentId": "SIM-BFMXPA04",
+      "amount": 1.0,
+      "status": "pending",
+      "simulate": true,
+      "createdAt": ""
+    },
+    "BFMXPA30": {
+      "paymentId": "SIM-BFMXPA30",
+      "amount": 1.0,
+      "status": "pending",
+      "simulate": true,
+      "createdAt": ""
+    },
+    "BFMXPAI2": {
+      "paymentId": "SIM-BFMXPAI2",
+      "amount": 1.0,
+      "status": "pending",
+      "simulate": true,
+      "createdAt": ""
+    }
+  }
+}

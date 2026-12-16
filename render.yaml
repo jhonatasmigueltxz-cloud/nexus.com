@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: nexusvendas
+    runtime: python
+    plan: free
+    buildCommand: "python3 -m py_compile server.py"
+    startCommand: "python3 server.py"
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PUBLIC_BASE_URL
+        value: https://nexusvendas.com
+      - key: MP_ACCESS_TOKEN
+        sync: false
+      - key: MP_WEBHOOK_SECRET
+        sync: false

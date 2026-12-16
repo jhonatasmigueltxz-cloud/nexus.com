@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>nexusvendas.com — Contas e Itens Blox Fruits</title>
+  <meta name="description" content="Loja de contas, espadas e serviços de Blox Fruits com entrega automática via Pix." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='72' font-size='68'>🍎</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="announce" id="announceBar">🟢 ENTREGA IMEDIATA VIA PIX • NICK E SENHA NA TELA 🟢</div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="wrap header-in">
+      <a class="logo" href="#" id="logoHome"><span class="logo-ico">🍎</span><span id="storeNameLogo">nexusvendas<em>.com</em></span></a>
+      <nav class="nav">
+        <a href="#inicio">Página Inicial</a>
+        <a href="#categorias">Categorias</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#como-comprar">Como Receber</a>
+        <a href="https://discord.com/users/1391081086498508870" target="_blank" rel="noopener" data-discord-link>💬 Suporte no Discord</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn-ghost" id="supportDiscordBtn" href="https://discord.com/users/1391081086498508870" target="_blank" rel="noopener" data-discord-link title="Falar com o suporte no Discord">💬 Suporte</a>
+        <button class="btn-ghost" id="myOrdersBtn" title="Suas compras entregues (nick e senha)">📦 Minhas Compras</button>
+        <button class="btn-ghost" id="openAiBtn" title="Assistente de IA para pagar com ajuda">🤖 Assistente IA</button>
+        <button class="btn-ghost" id="openAdminBtn" title="Área restrita ao dono da loja">🔒 Área do Dono</button>
+        <button class="btn-cart" id="openCartBtn">🛒 Carrinho <span class="cart-count" id="cartCount">0</span></button>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <!-- ================= LOJA ================= -->
+  <main id="storeView">
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="pill">🏴‍☠️ Contas • Espadas • Serviços</span>
+          <h1>Contas e itens de <span>Blox Fruits</span> prontos pra você</h1>
+          <p class="hero-sub">Contas upadas, espadas lendárias e serviços com <strong>entrega automática</strong>: pagou no Pix, a detecção libera e o <strong>nick e a senha aparecem na tela na hora</strong> — sem esperar ninguém, sem pedido manual.</p>
+          <div class="hero-cta">
+            <a class="btn-primary" href="#catalogo" data-catlink="contas">Ver contas à venda</a>
+            <a class="btn-outline" href="#catalogo" data-catlink="armas">⚔️ Ver espadas e itens</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong id="statProducts">0</strong><small>produtos ativos</small></div>
+            <div><strong>⚡ Minutos</strong><small>entrega após o Pix</small></div>
+            <div><strong>💚 Pix</strong><small>pagamento aprovado</small></div>
+          </div>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="hero-card-top"><span>⭐ MAIS VENDIDA</span><span class="tag">-36%</span></div>
+          <div class="fruit-big">🍎</div>
+          <h3>Conta Full — Lv. 2550</h3>
+          <p>Buddha V2 • Godhuman • 30M Bounty • Full Gear</p>
+          <div class="hero-price"><span class="old">R$ 139,90</span> <strong>R$ 89,90</strong></div>
+          <div class="promo-timer">🔥 Ofertas terminam em <strong id="promoTimer">--:--:--</strong></div>
+          <button class="btn-primary full" data-catlink="contas">Quero essa conta →</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-track">
+      <span>⚡ ENTREGA FLASH&nbsp;&nbsp;•&nbsp;&nbsp;💚 PIX APROVAÇÃO IMEDIATA&nbsp;&nbsp;•&nbsp;&nbsp;🔒 COMPRA 100% SEGURA&nbsp;&nbsp;•&nbsp;&nbsp;🎮 CONTAS 100% TESTADAS&nbsp;&nbsp;•&nbsp;&nbsp;🤖 SUPORTE IA 24H&nbsp;&nbsp;•&nbsp;&nbsp;🔥 OFERTAS TODOS OS DIAS&nbsp;&nbsp;•&nbsp;&nbsp;</span>
+      <span>⚡ ENTREGA FLASH&nbsp;&nbsp;•&nbsp;&nbsp;💚 PIX APROVAÇÃO IMEDIATA&nbsp;&nbsp;•&nbsp;&nbsp;🔒 COMPRA 100% SEGURA&nbsp;&nbsp;•&nbsp;&nbsp;🎮 CONTAS 100% TESTADAS&nbsp;&nbsp;•&nbsp;&nbsp;🤖 SUPORTE IA 24H&nbsp;&nbsp;•&nbsp;&nbsp;🔥 OFERTAS TODOS OS DIAS&nbsp;&nbsp;•&nbsp;&nbsp;</span>
+    </div></div>
+
+    <section class="trust wrap">
+      <div>⚡ <strong>Entrega automática</strong><small>Nick e senha na tela, na hora</small></div>
+      <div>🔒 <strong>Conta exclusiva</strong><small>Uma conta por compra, reservada pra você</small></div>
+      <div>🤖 <strong>Atendente IA</strong><small>Tira dúvidas e fecha o pedido no chat</small></div>
+      <div>💚 <strong>Pix copia e cola</strong><small>Valor exato, sem intermediário</small></div>
+    </section>
+
+    <!-- Escolha sua categoria (estilo BX) -->
+    <section class="wrap section" id="categorias" style="padding-top:.6rem">
+      <div class="section-head">
+        <div>
+          <h2>🎮 ESCOLHA SUA CATEGORIA</h2>
+          <p class="muted">Contas testadas, espadas lendárias e serviços — tudo com entrega imediata via Pix.</p>
+        </div>
+      </div>
+      <div class="game-grid" id="gameTiles"></div>
+    </section>
+
+    <!-- Catálogo -->
+    <section class="wrap section" id="catalogo">
+      <div class="section-head">
+        <div>
+          <h2 id="catalogTitle">Catálogo</h2>
+          <p id="catalogSub">Todos os produtos disponíveis no momento.</p>
+        </div>
+        <div class="tools">
+          <input type="search" id="searchInput" placeholder="🔍 Buscar conta, espada, serviço..." />
+          <select id="sortSelect" aria-label="Ordenar">
+            <option value="featured">Mais vendidos</option>
+            <option value="price-asc">Menor preço</option>
+            <option value="price-desc">Maior preço</option>
+            <option value="name">Nome A–Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="cats" id="catPills"></div>
+      <div class="grid" id="productGrid"></div>
+      <div class="empty" id="emptyState" hidden>
+        <div class="empty-ico">🏝️</div>
+        <h3>Nenhum produto encontrado</h3>
+        <p>Tente outra busca ou outra categoria.</p>
+        <button class="btn-outline" id="clearFiltersBtn">Limpar filtros</button>
+      </div>
+    </section>
+
+    <!-- Avaliações de quem comprou -->
+    <section class="wrap section" id="avaliacoes">
+      <div class="section-head">
+        <div>
+          <h2>⭐ O que nossos clientes dizem</h2>
+          <p class="muted" id="reviewCount">Avaliações de compras entregues automaticamente aqui do site.</p>
+        </div>
+      </div>
+      <div class="grid reviews-grid" id="reviewGrid"></div>
+      <div class="empty" id="reviewEmpty">
+        <div class="empty-ico">⭐</div>
+        <h3>Ainda sem avaliações por aqui</h3>
+        <p class="muted">Comprou e recebeu? Na tela de entrega você avalia com estrelas — sua avaliação aparece aqui.</p>
+      </div>
+    </section>
+
+    <section class="wrap section" id="como-comprar">
+      <h2 class="center">Como comprar</h2>
+      <p class="center muted">Automático do começo ao fim — sem falar com ninguém se não quiser.</p>
+      <div class="steps">
+        <article><span>1</span><h3>Escolha a conta</h3><p>Abra o anúncio da conta e clique em comprar. Uma conta do estoque fica reservada só pra você.</p></article>
+        <article><span>2</span><h3>Pague no Pix</h3><p>Cole o código Pix copia-e-cola no app do banco (valor exato) — ou fecha pelo <strong>atendente IA 💬</strong> no canto da tela.</p></article>
+        <article><span>3</span><h3>Receba na hora ⚡</h3><p>Pagou no Pix, a detecção libera sozinha: o <strong>nick e a senha aparecem na tela</strong> na hora. É só trocar a senha e jogar.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap section faq">
+      <h2 class="center">Perguntas frequentes</h2>
+      <details><summary>Quanto tempo demora a entrega?</summary><p>É automática: assim que o pagamento é detectado, o nick e a senha aparecem na tela na hora. Sem espera, sem botão e sem precisar chamar ninguém.</p></details>
+      <details><summary>Como recebo a conta comprada?</summary><p>Direto aqui no site, logo após o pagamento: exibimos <strong>nick</strong> e <strong>senha</strong> da conta reservada pra você (com botão de copiar). Troque a senha imediatamente após entrar.</p></details>
+      <details><summary>Posso parcelar?</summary><p>Aceitamos Pix. Para outros meios, fale com o suporte por e-mail e combinamos.</p></details>
+      <details><summary>Vocês fazem serviços (up de level/farm)?</summary><p>Sim! Na categoria Serviços: up de level e farm de Godhuman com acompanhamento do progresso. O prazo é o combinado no anúncio.</p></details>
+      <details><summary>O que é o Assistente IA e como ele ajuda no pagamento?</summary><p>O botão 🤖 no canto da tela abre o assistente: ele procura produtos pelo que você digita (ex.: “conta até R$ 90”), monta seu carrinho, mostra o total e te leva ao pagamento Pix com o código copia-e-cola pronto para colar no banco.</p></details>
+    </section>
+
+    <footer class="footer">
+      <div class="wrap footer-in">
+        <div><strong id="storeNameFooter">nexusvendas.com</strong><small>Contas e itens de Blox Fruits (Roblox).</small></div>
+        <div class="pay-badges"><span>💚 Pagamento PIX</span><span>⚡ Entrega Instantânea</span><span>🔒 100% Seguro</span><span>🤖 Suporte IA 24h</span><a href="https://discord.com/users/1391081086498508870" target="_blank" rel="noopener" data-discord-link>💬 Suporte no Discord</a></div>
+        <small class="muted">Site de vendas independente. Não afiliado à Roblox Corporation nem à Gamer Robot. Venda de contas pode ferir os Termos da Roblox — compre ciente do risco de punição pela plataforma.</small>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ================= ADMIN ================= -->
+  <main id="adminView" hidden>
+    <div class="wrap admin-top">
+      <button class="btn-ghost" id="backToStoreBtn">← Voltar para a loja</button>
+      <span class="pill">🔒 Área restrita</span>
+    </div>
+
+    <!-- Setup / Login -->
+    <section class="wrap auth-wrap" id="adminAuthBox">
+      <div class="auth-card">
+        <div class="auth-ico">🔐</div>
+        <!-- Primeira vez: criar senha -->
+        <form id="setupForm" hidden>
+          <h2>Criar senha de dono</h2>
+          <p class="muted">Este é o primeiro acesso. Crie a senha que <strong>só você</strong> vai usar para entrar na área de administração. Guarde bem — ela protege o painel.</p>
+          <label>Nova senha do dono<input type="password" id="setupPass" placeholder="Mínimo 6 caracteres" autocomplete="new-password" required /></label>
+          <label>Confirmar senha<input type="password" id="setupPass2" placeholder="Repita a senha" autocomplete="new-password" required /></label>
+          <button class="btn-primary full" type="submit">Criar senha e entrar no painel</button>
+        </form>
+        <!-- Login -->
+        <form id="loginForm" hidden>
+          <h2>Área do Dono</h2>
+          <p class="muted">Digite a senha de dono para adicionar contas, itens e preços.</p>
+          <label>Senha do dono<input type="password" id="loginPass" placeholder="Sua senha" autocomplete="current-password" required /></label>
+          <button class="btn-primary full" type="submit">Entrar no painel</button>
+          <p class="fine" id="loginError"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Painel logado -->
+    <section class="wrap admin-panel" id="adminPanel" hidden>
+      <div class="admin-head">
+        <div><h2>Painel do Dono</h2><p class="muted" id="adminWelcome">Adicione contas e itens, defina preços e veja as vendas automáticas.</p></div>
+        <button class="btn-danger-ghost" id="logoutBtn">Sair do painel</button>
+      </div>
+
+      <div class="admin-tabs" role="tablist">
+        <button class="atab active" data-atab="dashboard">📊 Visão geral</button>
+        <button class="atab" data-atab="products">📦 Produtos</button>
+        <button class="atab" data-atab="form">➕ Novo produto</button>
+        <button class="atab" data-atab="orders">⚡ Vendas <span class="badge" id="ordersBadge">0</span></button>
+        <button class="atab" data-atab="accounts">🎮 Contas <span class="badge" id="accountsBadge">0</span></button>
+        <button class="atab" data-atab="settings">⚙️ Configurações</button>
+      </div>
+
+      <!-- Dashboard -->
+      <div class="apane" data-apane="dashboard">
+        <div class="stats-grid">
+          <div class="stat-card"><small>Total de produtos</small><strong id="stTotal">0</strong></div>
+          <div class="stat-card"><small>Ativos na loja</small><strong id="stActive">0</strong></div>
+          <div class="stat-card"><small>Vendas</small><strong id="stOrders">0</strong><small id="stPendingInfo"></small></div>
+          <div class="stat-card"><small>Vendas registradas</small><strong id="stRevenue">R$ 0,00</strong></div>
+        </div>
+        <div class="card-box">
+          <h3>⚡ Últimas vendas</h3>
+          <div id="recentOrders"></div>
+        </div>
+      </div>
+
+      <!-- Lista de produtos -->
+      <div class="apane" data-apane="products" hidden>
+        <div class="card-box">
+          <div class="row-between"><h3>Produtos cadastrados</h3><button class="btn-primary sm" id="newProductBtn">➕ Adicionar produto</button></div>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th>Produto</th><th>Categoria</th><th>Preço</th><th>Estoque</th><th>Status</th><th>Ações</th></tr></thead>
+            <tbody id="adminProductRows"></tbody>
+          </table></div>
+        </div>
+      </div>
+
+      <!-- Form adicionar/editar -->
+      <div class="apane" data-apane="form" hidden>
+        <form class="card-box form-grid" id="productForm">
+          <h3 id="formTitle">➕ Adicionar novo produto</h3>
+          <input type="hidden" id="pId" />
+          <label>Categoria
+            <select id="pCategory">
+              <option value="contas">🎮 Conta Blox Fruits</option>
+              <option value="armas">⚔️ Espada / Arma</option>
+              <option value="outros">✨ Outros / Serviços</option>
+            </select>
+          </label>
+          <label>Nome do produto *<input id="pName" placeholder="Ex.: Conta Full Lv 2550 — Buddha V2" required /></label>
+          <label>Preço (R$) *<input id="pPrice" type="number" min="0" step="0.01" placeholder="89.90" required /></label>
+          <label>Preço antigo (opcional, p/ desconto)<input id="pOldPrice" type="number" min="0" step="0.01" placeholder="139.90" /></label>
+          <label>Estoque *<input id="pStock" type="number" min="0" step="1" value="1" required /></label>
+          <label>Ícone (emoji)<input id="pEmoji" maxlength="4" placeholder="🍎" /></label>
+          <label>Cor do card
+            <select id="pTheme">
+              <option value="red">🔴 Vermelho</option><option value="purple">🟣 Roxo</option>
+              <option value="blue">🔵 Azul</option><option value="green">🟢 Verde</option>
+              <option value="gold">🟡 Dourado</option><option value="pink">🌸 Rosa</option>
+            </select>
+          </label>
+          <label>Selo (opcional)<input id="pBadge" maxlength="24" placeholder="Ex.: MAIS VENDIDA" /></label>
+          <label>URL da imagem (opcional)<input id="pImage" type="url" placeholder="https://... (se vazio, usa o emoji)" /></label>
+          <label class="full">Descrição<textarea id="pDesc" rows="3" placeholder="Descreva nível, raça, frutas, mastery, bounty, o que está incluso..."></textarea></label>
+          <label class="full">Detalhes (um por linha)<textarea id="pDetails" rows="3" placeholder="Lv. 2550&#10;Godhuman&#10;30M Bounty"></textarea></label>
+          <label class="checkline"><input type="checkbox" id="pActive" checked /> Produto ativo (visível na loja)</label>
+          <div class="full row-gap">
+            <button class="btn-primary" type="submit" id="saveProductBtn">💾 Salvar produto</button>
+            <button class="btn-ghost" type="button" id="cancelEditBtn">Cancelar edição</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Pedidos -->
+      <div class="apane" data-apane="orders" hidden>
+        <div class="card-box">
+          <h3>⚡ Vendas automáticas</h3>
+          <p class="fine" style="margin:-.4rem 0 1rem">Pagou no Pix = conta entregue na hora, sem você precisar fazer nada. Aqui fica o registro com o nick/senha entregues.</p>
+          <div id="adminOrders"></div>
+        </div>
+      </div>
+
+      <!-- Cofre de contas (nick + senha) -->
+      <div class="apane" data-apane="accounts" hidden>
+        <form class="card-box form-grid" id="accountForm">
+          <h3 id="accFormTitle">🎮 Adicionar conta à venda</h3>
+          <input type="hidden" id="accId" />
+          <label>Nick da conta *<input id="accNick" placeholder="Ex.: bloxfruit_king123" required autocomplete="off" /></label>
+          <label>Senha da conta *
+            <input id="accPass" type="password" placeholder="Senha da conta do Roblox" required autocomplete="new-password" />
+          </label>
+          <label class="checkline"><input type="checkbox" id="accShowPass" /> Mostrar senha</label>
+          <label>Produto vinculado (anúncio da conta)
+            <select id="accProduct"><option value="">Sem produto — estoque manual</option></select>
+          </label>
+          <label>Status
+            <select id="accStatus"><option value="disponivel">✅ Disponível</option><option value="vendida">🏷️ Vendida</option></select>
+          </label>
+          <label>Nível<input id="accLevel" placeholder="Ex.: 2550" /></label>
+          <label>E-mail da conta (opcional)<input id="accEmail" type="email" placeholder="email@exemplo.com" autocomplete="off" /></label>
+          <label class="full">Observações<textarea id="accNotes" rows="2" placeholder="Raça, espadas, estilos de luta, tem 2FA..."></textarea></label>
+          <div class="full row-gap">
+            <button class="btn-primary" type="submit" id="saveAccountBtn">💾 Salvar conta</button>
+            <button class="btn-ghost" type="button" id="cancelAccBtn">Cancelar edição</button>
+          </div>
+          <p class="fine full">🔒 Isso fica <strong>só aqui dentro da Área do Dono</strong> — o cliente nunca vê nick/senha. Conta vinculada e <strong>disponível soma +1 no estoque</strong> do produto; ao vender, baixa sozinho.</p>
+        </form>
+
+        <div class="card-box">
+          <div class="row-between"><h3 style="margin:0">🔐 Cofre de contas</h3><span class="pill" id="accCountPill">0 contas</span></div>
+          <p class="fine" style="margin:.6rem 0 1rem">Quando um pedido de conta for pago, copie nick e senha daqui e entregue pro cliente — depois marque como <strong>Vendida</strong>.</p>
+          <div class="table-wrap"><table class="table">
+            <thead><tr><th>Nick / senha</th><th>Produto</th><th>Status</th><th>Ações</th></tr></thead>
+            <tbody id="adminAccountRows"></tbody>
+          </table></div>
+        </div>
+      </div>
+
+      <!-- Configurações -->
+      <div class="apane" data-apane="settings" hidden>
+        <form class="card-box form-grid" id="settingsForm">
+          <h3>⚙️ Configurações da loja</h3>
+          <label>Nome da loja<input id="sStoreName" placeholder="nexusvendas.com" /></label>
+          <label>E-mail de suporte da loja<input id="sSupportEmail" type="email" placeholder="suporte@sualoja.com" /></label>
+          <label>Link do Discord do suporte<input id="sDiscordSupport" type="url" placeholder="https://discord.com/users/..." /></label>
+          <label class="full">Chave Pix / instruções<input id="sPix" placeholder="Sua chave Pix exibida no checkout" /></label>
+          <label>Nome do recebedor (Pix)<input id="sPixName" placeholder="Nome que aparece no Pix (máx. 25 letras)" /></label>
+          <label>Cidade do recebedor (Pix)<input id="sPixCity" placeholder="Ex.: SAO PAULO" /></label>
+          <label>Nome do atendente IA<input id="sAiName" placeholder="Miguel" /></label>
+          <label>Cupom de desconto (código)<input id="sCouponCode" placeholder="Ex.: BF10" /></label>
+          <label>Desconto do cupom (%)<input id="sCouponPct" type="number" min="0" max="90" step="1" placeholder="10" /></label>
+          <label class="full">URL do servidor de pagamento (opcional)<input id="sPixServerUrl" type="url" placeholder="Vazio = mesmo endereço do site (server.py)" /></label>
+          <p class="fine full">💚 Com o <strong>server.py</strong> rodando (+ token do Mercado Pago), o Pix é gerado pelo servidor e a entrega (nick/senha) libera <strong>sozinha</strong> quando o pagamento é detectado — o cliente não precisa tocar em nada.</p>
+          <label class="full">URL do assistente de IA (opcional)<input id="sAiEndpoint" type="url" placeholder="Seu endpoint compatível com OpenAI — vazio = IA local do Miguel" /></label>
+          <label class="full">Chave de API da IA (opcional)<input id="sAiApiKey" type="password" placeholder="sk-... (fica salva só neste navegador)" autocomplete="off" /></label>
+          <p class="fine full">🤖 Com endpoint (+ chave, se o seu pedir) configurados, o Miguel responde <strong>qualquer pergunta</strong> usando IA externa com o contexto da loja (produtos e preços reais). Sem endpoint, ele usa a IA local integrada. ⚠️ Pra loja pública, o ideal é chamar a IA por um servidor seu — a chave não deve ficar exposta no navegador dos clientes.</p>
+          <p class="fine full">Com a chave Pix + nome/cidade preenchidos, a loja gera automaticamente o <strong>código Pix copia-e-cola</strong> com o valor exato de cada pedido. O campo de IA é opcional: sem ele, o assistente local já busca produtos, monta o carrinho e guia o pagamento.</p>
+          <label class="full">Texto da barra superior<input id="sAnnounce" placeholder="⚡ Entrega rápida • Pagamento via Pix" /></label>
+          <div class="full"><button class="btn-primary" type="submit">Salvar configurações</button></div>
+        </form>
+
+        <form class="card-box form-grid" id="changePassForm">
+          <h3>🔑 Trocar senha do dono</h3>
+          <label>Senha atual<input type="password" id="cpCurrent" required /></label>
+          <label>Nova senha<input type="password" id="cpNew" placeholder="Mínimo 6 caracteres" required /></label>
+          <div class="full"><button class="btn-primary" type="submit">Trocar senha</button></div>
+        </form>
+
+        <div class="card-box">
+          <h3>💾 Backup dos produtos</h3>
+          <p class="muted">Exporte/importe seus produtos e pedidos (arquivo JSON). Útil para guardar ou mover para outro navegador.</p>
+          <div class="row-gap">
+            <button class="btn-outline" id="exportBtn" type="button">⬇ Exportar backup</button>
+            <label class="btn-outline file-label">⬆ Importar backup<input type="file" id="importFile" accept=".json,application/json" hidden /></label>
+          </div>
+          <p class="fine">⚠️ Os dados ficam salvos <strong>neste navegador</strong> (localStorage). Se limpar os dados do navegador, você perde o cadastro — faça backup.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= CARRINHO ================= -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="cartDrawer" hidden aria-label="Carrinho">
+    <div class="drawer-head"><h3>🛒 Seu carrinho</h3><button id="closeCartBtn" aria-label="Fechar">✕</button></div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-foot">
+      <div class="coupon-row"><input id="couponInput" placeholder="🎟️ Cupom de desconto" /><button class="btn-outline" id="applyCouponBtn" type="button">Aplicar</button></div>
+      <div class="row-between" id="cartSubtotalRow" hidden><span>Subtotal</span><span id="cartSubtotal">R$ 0,00</span></div>
+      <div class="row-between" id="cartDiscountRow" hidden><span>🎟️ Cupom</span><strong id="cartDiscount" style="color:var(--green)">-R$ 0,00</strong></div>
+      <div class="row-between"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
+      <button class="btn-primary full" id="checkoutBtn">Finalizar compra →</button>
+      <button class="btn-outline full" id="aiPayBtn">🤖 Pagar com ajuda do Assistente IA</button>
+      <a class="btn-outline full" href="https://discord.com/users/1391081086498508870" target="_blank" rel="noopener" data-discord-link>💬 Falar com o suporte</a>
+      <p class="fine center">💚 Pix copia e cola • ⚡ Entrega automática do nick/senha na tela</p>
+    </div>
+  </aside>
+
+  <!-- ================= MODAIS ================= -->
+  <div class="modal-wrap" id="productModal" hidden>
+    <div class="modal">
+      <button class="modal-x" data-close="productModal">✕</button>
+      <div id="productModalBody"></div>
+    </div>
+  </div>
+
+  <div class="modal-wrap" id="checkoutModal" hidden>
+    <div class="modal">
+      <button class="modal-x" data-close="checkoutModal">✕</button>
+      <div id="checkoutBody"></div>
+    </div>
+  </div>
+
+  <div class="modal-wrap" id="myOrdersModal" hidden>
+    <div class="modal" style="max-width:640px">
+      <button class="modal-x" data-close="myOrdersModal">✕</button>
+      <div id="myOrdersBody"></div>
+    </div>
+  </div>
+
+  <!-- ================= ASSISTENTE IA DE PAGAMENTO ================= -->
+  <button id="aiFab" class="ai-fab" title="Abrir o atendimento">💬 <span id="aiFabLabel">Falar com o atendente</span><span class="ai-dot"></span><span class="badge ai-unseen" id="aiUnseen" hidden>1</span></button>
+  <section id="aiPanel" class="ai-panel" hidden aria-label="Atendimento da loja">
+    <div class="ai-head">
+      <div class="ai-avatar" id="aiAvatar">M</div>
+      <div class="ai-head-info"><strong id="aiBotName">Miguel • Assistente IA</strong><small><span class="ai-online"></span><span id="aiHeadStatus">Online agora • responde na hora</span></small></div>
+      <button id="aiClose" aria-label="Fechar assistente">✕</button>
+    </div>
+    <div class="ai-messages" id="aiMessages"></div>
+    <div class="ai-chips" id="aiChips">
+      <button data-ai-ask="Como pago com Pix?">💚 Como pago?</button>
+      <button data-ai-ask="Quero uma conta até R$ 90">🍎 Conta até R$ 90</button>
+      <button data-ai-action="myorders">📦 Minhas compras</button>
+      <button data-ai-ask="É seguro comprar aqui?">🤔 É seguro?</button>
+      <button data-ai-ask="Ver meu carrinho">🛒 Meu carrinho</button>
+      <button data-ai-ask="Quero falar com o dono">💬 Falar com o dono</button>
+    </div>
+    <form class="ai-form" id="aiForm">
+      <input id="aiInput" placeholder="Ex.: quero uma espada até R$ 80..." autocomplete="off" aria-label="Pergunte ao assistente" />
+      <button type="submit" class="btn-primary" aria-label="Enviar">➤</button>
+    </form>
+    <p class="ai-fine">Atendimento virtual da loja: tira dúvidas, monta o pedido e guia o Pix. Precisou de um humano? Digite <em>“falar com o dono”</em>.</p>
+  </section>
+
+  <button id="musicBtn" class="music-btn" title="Música relaxante de fundo" aria-pressed="false">🔇 Música OFF</button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+  <script src="bg-music.js"></script>
+</body>
+</html>
